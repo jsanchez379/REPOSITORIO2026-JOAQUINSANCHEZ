@@ -7,7 +7,7 @@ int main() {
     int i, posicion;
     char opcion[20];
 
-    // Cargar los datos del vector
+    
     printf("Ingrese 5 valores para el vector:\n");
 
     for (i = 0; i < 5; i++) {
@@ -15,7 +15,7 @@ int main() {
         scanf("%d", &vector[i]);
     }
 
-    // Consultar los datos
+   
     do {
 
         printf("\nEscriba continuar o finalizar: ");
